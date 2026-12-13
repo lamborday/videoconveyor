@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — VideoConveyor</title>
+  <style>
+    :root { --bg:#0b0f19; --card:#121826; --border:#1f293d; --text:#eef2ff; --muted:#9aa7c2; --accent:#38bdf8; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,sans-serif; background:var(--bg); color:var(--text); line-height:1.7; }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 36px 24px 72px; }
+    header { display:flex; justify-content:space-between; align-items:center; padding-bottom:20px; border-bottom:1px solid var(--border); margin-bottom:32px; }
+    header a { color: var(--accent); text-decoration:none; font-size:14px; margin-left:16px; }
+    .brand { font-weight:800; font-size:20px; color:var(--text); text-decoration:none; margin-left:0; }
+    h1 { margin:0 0 8px; font-size:32px; }
+    .meta { color:var(--muted); font-size:14px; margin-bottom:28px; }
+    h2 { font-size:19px; margin:28px 0 10px; color:#fff; }
+    p, li { color:var(--muted); font-size:15px; }
+    a { color:var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html">VideoConveyor</a>
+      <nav>
+        <a href="index.html">Overview</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <h1>Privacy Policy</h1>
+    <div class="meta">Effective Date: December 13, 2026 · Application: VideoConveyor (Desktop)</div>
+
+    <h2>1. Overview</h2>
+    <p>
+      VideoConveyor is a local-first Windows desktop application. We respect creator privacy and process only the
+      minimum TikTok API data required to display your connected profile and upload videos at your explicit direction.
+    </p>
+
+    <h2>2. Data Accessed via TikTok APIs</h2>
+    <p>When you authorize VideoConveyor through TikTok Login Kit, VideoConveyor requests only the following scopes:</p>
+    <ul>
+      <li><code>user.info.basic</code>: Used exclusively to display your TikTok display name, avatar, and open ID inside the local desktop UI so you can verify which account is active before posting.</li>
+      <li><code>video.upload</code>: Used to transfer locally rendered video files to your TikTok Drafts/Inbox when you choose Draft upload.</li>
+      <li><code>video.publish</code>: Used to query your creator publishing capabilities (<code>creator_info/query</code>) and directly publish videos to TikTok with the exact privacy, interaction, and disclosure settings you manually choose.</li>
+    </ul>
+    <p>VideoConveyor never collects, requests, or stores your TikTok password.</p>
+
+    <h2>3. Storage &amp; No External Servers</h2>
+    <p>
+      VideoConveyor runs locally on your personal desktop computer. OAuth 2.0 access tokens, refresh tokens, video files,
+      and local publishing history are stored exclusively on your local disk. VideoConveyor does <strong>not</strong>
+      transmit your tokens or videos to any third-party cloud server other than directly to TikTok's official API
+      endpoints (<code>open.tiktokapis.com</code>) when you initiate an upload.
+    </p>
+
+    <h2>4. Data Sharing &amp; Selling</h2>
+    <p>
+      We do not sell, rent, trade, or share your personal data or TikTok API data with any third parties, advertisers,
+      or data brokers.
+    </p>
+
+    <h2>5. Data Retention &amp; Deletion</h2>
+    <p>
+      Because all tokens and logs reside locally on your computer, you have complete control over retention and deletion.
+      You can delete all stored credentials immediately by removing the local <code>tokens/</code> directory or
+      revoking VideoConveyor's access in your TikTok account settings. You may also contact us at
+      <a href="mailto:tima.noskov2009@icloud.com">tima.noskov2009@icloud.com</a> for any privacy request.
+    </p>
+
+    <h2>6. Contact</h2>
+    <p>
+      Privacy contact: <a href="mailto:tima.noskov2009@icloud.com">tima.noskov2009@icloud.com</a>
+    </p>
+  </div>
+</body>
+</html>

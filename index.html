@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VideoConveyor — Desktop Creator Studio for Short-Form Video</title>
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --card: #121826;
+      --border: #1f293d;
+      --text: #eef2ff;
+      --muted: #9aa7c2;
+      --accent: #38bdf8;
+      --accent2: #a855f7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top right, rgba(168,85,247,0.14), transparent 40%),
+                  radial-gradient(circle at top left, rgba(56,189,248,0.14), transparent 40%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 36px 24px 72px; }
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding-bottom: 24px; border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      font-weight: 800; font-size: 20px; letter-spacing: 0.3px;
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    nav a {
+      color: var(--muted); text-decoration: none; margin-left: 20px; font-size: 14px;
+    }
+    nav a:hover { color: var(--text); }
+    .hero { padding: 52px 0 36px; }
+    h1 { font-size: 40px; line-height: 1.15; margin: 0 0 16px; }
+    .lead { font-size: 18px; color: var(--muted); max-width: 680px; margin: 0 0 28px; }
+    .badge {
+      display: inline-block; padding: 6px 12px; border-radius: 999px;
+      background: rgba(56,189,248,0.12); border: 1px solid rgba(56,189,248,0.35);
+      color: var(--accent); font-size: 13px; font-weight: 600; margin-bottom: 16px;
+    }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 18px; margin-top: 28px;
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 22px;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 17px; }
+    .card p { margin: 0; color: var(--muted); font-size: 14px; }
+    .section { margin-top: 44px; }
+    .section h2 { font-size: 22px; margin: 0 0 12px; }
+    ul { color: var(--muted); padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    footer {
+      margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+      color: var(--muted); font-size: 13px;
+    }
+    footer a { color: var(--accent); text-decoration: none; margin-right: 16px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">VideoConveyor</div>
+      <nav>
+        <a href="index.html">Overview</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="badge">Desktop Creator Publishing Studio</div>
+      <h1>Prepare &amp; Publish Vertical Clips Directly to Your TikTok Account</h1>
+      <p class="lead">
+        VideoConveyor is a Windows desktop creator workflow tool that helps content creators edit vertical 9:16 video clips,
+        generate subtitles, review metadata, and upload finished videos directly to their own authorized TikTok accounts via
+        the official TikTok Login Kit and Content Posting API.
+      </p>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3>Official TikTok Login Kit</h3>
+        <p>Creators sign in directly with TikTok OAuth 2.0 (<code>user.info.basic</code>). VideoConveyor never asks for or stores TikTok passwords.</p>
+      </div>
+      <div class="card">
+        <h3>Creator-Controlled Direct Post</h3>
+        <p>Before publishing (<code>video.publish</code>), creators see their connected nickname, preview the video, manually pick privacy level, interaction permissions, and commercial content disclosures.</p>
+      </div>
+      <div class="card">
+        <h3>Save to TikTok Drafts / Inbox</h3>
+        <p>Prefer to add TikTok sounds or final edits on mobile? Send clips directly to your TikTok Inbox as drafts via <code>video.upload</code>.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>How VideoConveyor Works</h2>
+      <ul>
+        <li><strong>Step 1 — Local Rendering:</strong> Creators render vertical 9:16 videos locally on their own workstation with GPU acceleration and subtitles.</li>
+        <li><strong>Step 2 — Authorized Connection:</strong> Inside the VideoConveyor Desktop Studio window, creators click <em>Connect with TikTok</em> and grant OAuth permissions on <code>tiktok.com</code>.</li>
+        <li><strong>Step 3 — Transparent Publishing Review:</strong> VideoConveyor queries TikTok's <code>creator_info</code> endpoint, displays the creator's profile and permitted options, and requires explicit selection of privacy and interaction controls before uploading.</li>
+        <li><strong>Step 4 — Local Token Storage:</strong> OAuth tokens remain solely on the creator's local desktop machine and can be revoked at any time from TikTok settings.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>Contact &amp; Support</h2>
+      <p style="color: var(--muted);">
+        For support, data deletion requests, or API compliance inquiries, contact:
+        <a href="mailto:tima.noskov2009@icloud.com" style="color: var(--accent);">tima.noskov2009@icloud.com</a>
+      </p>
+    </section>
+
+    <footer>
+      <div>© 2026 VideoConveyor. Independent desktop creator tool. Not affiliated with TikTok Inc.</div>
+      <div>
+        <a href="terms.html">Terms of Service</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
